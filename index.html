@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Emotion Detective</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="game-container">
+
+        <!-- GAME TITLE -->
+        <h1>😊 Emotion Detective</h1>
+
+        <p class="subtitle">
+            Let's discover feelings together!
+        </p>
+
+
+        <!-- LEVEL -->
+        <h3 id="level">
+            Level 1 - Meet the Emotions
+        </h3>
+
+
+        <!-- PROGRESS -->
+        <p id="progress">
+            Question 1 of 4
+        </p>
+
+        <div class="progress-bar">
+            <div id="progress-fill"></div>
+        </div>
+
+
+        <!-- QUESTION -->
+        <div class="question-box">
+
+            <h2 id="question">
+                How is this character feeling?
+            </h2>
+
+        </div>
+
+
+        <!-- VOICE CONTROLS -->
+        <div class="voice-controls">
+
+            <button id="speak-button">
+                🔊 Listen to Question
+            </button>
+
+            <button id="mute-button">
+                🔇 Mute Voice
+            </button>
+
+        </div>
+
+
+        <!-- EMOTION -->
+        <div id="character" class="character">
+            😊
+        </div>
+
+
+        <!-- ANSWER OPTIONS -->
+        <div id="options" class="options">
+        </div>
+
+
+        <!-- FEEDBACK -->
+        <p id="feedback">
+            Choose the correct feeling!
+        </p>
+
+
+        <!-- SCORE -->
+        <p id="score">
+            Score: 0
+        </p>
+
+
+        <!-- NEXT BUTTON -->
+        <button id="next-button" disabled>
+            Next Question →
+        </button>
+
+    </div>
+
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
